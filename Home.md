@@ -15,4 +15,6 @@ https://github.com/cockroachdb/rpc-bench
 ## Research
 https://arxiv.org/pdf/1412.6651.pdf
 
- https://arxiv.org/pdf/1804.01138.pdf
+https://arxiv.org/pdf/1804.01138.pdf
+
+http://www.cs.cmu.edu/~muli/file/parameter_server_osdi14.pdf
